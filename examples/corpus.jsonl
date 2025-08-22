@@ -1,0 +1,4 @@
+{"id":"doc-1","text":"Hybrid retrieval blends lexical precision and semantic recall for multimodal RAG.","modality":"text","tags":["rag","retrieval"]}
+{"id":"doc-2","text":"A lightweight benchmark should separate data prep, inference, and scoring for reproducibility.","modality":"text","tags":["evaluation","reproducibility"]}
+{"id":"img-1","text":"Diagram showing cross-modal encoder with late fusion reranker.","modality":"image","tags":["diagram","multimodal"]}
+{"id":"doc-3","text":"Agent memory benefits from recency-aware ranking and deduplication.","modality":"text","tags":["agent","memory"]}
