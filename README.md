@@ -50,3 +50,6 @@ Each line in `corpus.jsonl`:
 
 ## Acknowledgement
 The repo design is inspired by open-source trends in hybrid retrieval and standardized VLM evaluation pipelines.
+
+## Dev Notes
+This repo prioritizes transparent baselines over heavy dependencies.
